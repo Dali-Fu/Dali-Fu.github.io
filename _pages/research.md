@@ -58,6 +58,10 @@ text-align: justify}
 
 📑重回可分劳动——不确定冲击视角下的灵活就业与周期波动
 
+📑[**高级宏观经济学讲义汇编**](https://Dali-Fu.github.io/_research/高级宏观经济学讲义汇编-序言)
+
+📑[**量化宏观经济_理论_方法与中国实践**](https://Dali-Fu.github.io/_research/量化宏观经济_理论_方法与中国实践-序言)
+
 
 
 ## Publications
