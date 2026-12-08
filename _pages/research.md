@@ -52,17 +52,17 @@ text-align: justify}
 
 📑政府债务扩张及其治理——理论分析框架、宏观效应与政策应对
 
-📑[金融业态多样性与经济韧性：基于共生理论的视角]
+📑金融业态多样性与经济韧性：基于共生理论的视角
 
-📑[数字货币、货币政策工具与最优货币规则]
+📑数字货币、货币政策工具与最优货币规则
 
 📑重回可分劳动——不确定冲击视角下的灵活就业与周期波动
 
 📑[**高级宏观经济学讲义汇编**](https://Dali-Fu.github.io/_research/高级宏观经济学讲义汇编-序言)
+- [![目录](https://img.shields.io/badge/目录-contents-8A2BE2)](https://www.jianguoyun.com/p/DXw9tKMQjtiKCRi_h68GIAA) [![下载: download](https://img.shields.io/badge/下载-download-green)](https://www.jianguoyun.com/p/DUMJzkIQjtiKCRi0h68GIAA) [![slides](https://img.shields.io/badge/sildes-red)](https://Dali-Fu.github.io/files/404.md) ![code: data](https://img.shields.io/badge/code-data-blue)
 
-📑[**量化宏观经济_理论_方法与中国实践**](https://Dali-Fu.github.io/_research/量化宏观经济_理论_方法与中国实践-序言)
-
-
+📑[**量化宏观经济：理论、方法与中国实践**](https://Dali-Fu.github.io/_research/量化宏观经济_理论_方法与中国实践-序言)
+- [![目录](https://img.shields.io/badge/目录-contents-8A2BE2)](https://www.jianguoyun.com/p/DeM8WFQQjtiKCRi6h68GIAA) [![下载: download](https://img.shields.io/badge/下载-download-green)](https://www.jianguoyun.com/p/DSeeJ3wQjtiKCRi3h68GIAA) [![slides](https://img.shields.io/badge/sildes-red)](https://Dali-Fu.github.io/files/404.md) ![code: data](https://img.shields.io/badge/code-data-blue)
 
 ## Publications
 
